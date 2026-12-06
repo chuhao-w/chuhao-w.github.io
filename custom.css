@@ -58,3 +58,4 @@ h3 { font-size: 17px; margin: 0 0 8px; }
 @media (max-width: 760px) { body { padding: 0 24px; } .intro { grid-template-columns: minmax(0,1fr) 135px; gap: 28px; padding: 50px 0; } .content-section { grid-template-columns: 1fr; gap: 18px; padding: 45px 0; } }
 @media (max-width: 520px) { body { padding: 0 20px; } .site-header { align-items: flex-start; flex-direction: column; gap: 13px; padding: 20px 0; } .site-header nav { justify-content: flex-start; gap: 8px 20px; } .intro { grid-template-columns: 1fr; padding: 44px 0 50px; } .portrait { grid-row: 1; width: 110px; } .site-footer { flex-direction: column; gap: 6px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
